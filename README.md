@@ -10,7 +10,7 @@ A full-stack software engineer, Flutter developer and AI solutions developer fro
 
 - 💼 Independent freelancer, open to remote Flutter, full-stack and AI projects.
 - 🔭 I work with cross-platform apps, APIs, databases, RAG chatbots, voice assistants and automation.
-- 🎓 Former Senior Flutter Developer at DecodeUp (P) Limited and Senior Flutter & Full-Stack Developer at The Anantkaal LLP. Flutter development training at Creative Design & Multimedia Institute (2020–21).
+- 🎓 Former Senior Flutter Developer at DecodeUp (P) Limited and Senior Flutter & Full-Stack Developer at The Anantkaal LLP.
 - 🌐 [Portfolio, career history and case studies](https://dixit-pambhar.vercel.app/)
 
 ## Tools
