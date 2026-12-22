@@ -1,78 +1,69 @@
-# Hi, I'm Dixit Pambhar 👋
+# Hi, I'm Dixit Pambhar
 
-**Full-Stack Software Engineer · Flutter Developer · AI Solutions Developer**  
-📍 Surat, India · Independent freelancer · Available for remote projects
+A full-stack software engineer, Flutter developer and AI solutions developer from Surat, India. I build mobile apps, web products and practical AI-powered workflows for founders and product teams.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://dixit-pambhar.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dixit-flutter-developer/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dixitpambhar9232@gmail.com) [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/dixit9232?public_mode=true)
+## About Me
 
-## About me
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=flat&logo=vercel&logoColor=white)](https://dixit-pambhar.vercel.app/) [![Mail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:dixitpambhar9232@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dixit-flutter-developer/) [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=flat&logo=fiverr&logoColor=white)](https://www.fiverr.com/dixit9232?public_mode=true) [![GitHub stars](https://img.shields.io/github/stars/dixit9232?color=f4b942&logo=github)](https://github.com/dixit9232?tab=repositories&type=public) [![GitHub followers](https://img.shields.io/github/followers/dixit9232?color=27da6b&logo=github)](https://github.com/dixit9232?tab=followers)
 
-I build mobile applications, full-stack products, and practical AI features for founders and product teams. My background in Flutter, APIs, and data integrations helps me take a product from its first usable screen through testing, deployment, and handoff.
+- 💼 Independent freelancer, open to remote Flutter, full-stack and AI projects.
+- 🔭 I work with cross-platform apps, APIs, databases, RAG chatbots, voice assistants and automation.
+- 🎓 Former Senior Flutter Developer at DecodeUp (P) Limited and Senior Flutter & Full-Stack Developer at The Anantkaal LLP. Flutter development training at Creative Design & Multimedia Institute (2020–21).
+- 🌐 [Portfolio, career history and case studies](https://dixit-pambhar.vercel.app/)
 
-- **Mobile:** Cross-platform iOS and Android apps with maintainable architecture and responsive interfaces.
-- **Web & backend:** Modern web experiences, REST APIs, authentication, databases, payments, and admin workflows.
-- **Applied AI:** Retrieval-augmented generation (RAG), AI voice assistants, WhatsApp automation, and integrations with human review where needed.
-- **Game development:** Interactive browser games, Flutter games, guided tutorials, and reusable developer tools.
+## Tools
 
-Previously a Senior Flutter Developer at DecodeUp (P) Limited and Senior Flutter & Full-Stack Developer at The Anantkaal LLP. Now working independently with clients and product teams. [Career history & training →](https://dixit-pambhar.vercel.app/about)
+<a href="https://github.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" width="40" height="40" /></a> <a href="https://git-scm.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="40" height="40" /></a> <a href="https://www.figma.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="40" height="40" /></a> <a href="https://www.postman.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman" width="40" height="40" /></a> <a href="https://github.com/features/actions" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40" /></a>
 
-## Technology stack
+## Technology Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) · Riverpod · BLoC · GetX |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) · JavaScript · HTML/CSS · Tailwind CSS |
-| **Backend & data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) · Express · REST APIs |
-| **Databases & cloud** | ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) · MySQL · MongoDB · SQLite |
-| **AI & integrations** | OpenAI · Gemini · RAG · WhatsApp Business Platform · webhooks · Stripe |
-| **Tools & quality** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) · Figma · automated testing · CI/CD |
+<a href="https://flutter.dev" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" width="40" height="40" /></a> <a href="https://dart.dev" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt="Dart" width="40" height="40" /></a> <a href="https://react.dev" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="40" height="40" /></a> <a href="https://nextjs.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40" /></a> <a href="https://www.typescriptlang.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40" /></a> <a href="https://tailwindcss.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="40" height="40" /></a> <a href="https://nodejs.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" /></a> <a href="https://expressjs.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express" width="40" height="40" /></a> <a href="https://laravel.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" width="40" height="40" /></a> <a href="https://www.python.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="40" height="40" /></a> <a href="https://firebase.google.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" width="40" height="40" /></a> <a href="https://supabase.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" width="40" height="40" /></a> <a href="https://www.postgresql.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" /></a> <a href="https://www.mysql.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" /></a> <a href="https://www.mongodb.com" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40" /></a> <a href="https://www.sqlite.org" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite" width="40" height="40" /></a>
 
-## Featured projects
+**Mobile:** Riverpod · BLoC · GetX | **AI & integrations:** OpenAI · Gemini · RAG · WhatsApp · Stripe
 
-### AI, mobile & full-stack products
+## Stats
 
-| Project | What it does |
-| :--- | :--- |
-| [**AI RAG Chatbot**](https://dixit-pambhar.vercel.app/projects/ai-rag-chatbot) | Document-grounded answers with page-level citations and a fallback when the knowledge base cannot answer. |
-| [**Learnova**](https://dixit-pambhar.vercel.app/projects/learnova) | AI-assisted learning content, quizzes, assessments, and Stripe checkout. |
-| [**FaithConnect**](https://dixit-pambhar.vercel.app/projects/faithconnect) | Flutter community app with content discovery, publishing, direct messaging, and notifications. |
-| [**EcoStock**](https://dixit-pambhar.vercel.app/projects/ecostock) | Warehouse inventory app and admin dashboard for stock movements, reporting, alerts, and access roles. |
-| [**AI Phone Receptionist**](https://dixit-pambhar.vercel.app/case-studies/ai-phone-receptionist) | Engineering case study for automating business calls. |
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=dixit9232&show_icons=true&theme=material-palenight&hide_border=false)](https://github.com/dixit9232)
 
-[Explore all projects](https://dixit-pambhar.vercel.app/projects) · [Read the engineering case studies](https://dixit-pambhar.vercel.app/case-studies)
+[![GitHub streak](https://streak-stats.demolab.com/?user=dixit9232&theme=material-palenight&hide_border=false)](https://github.com/dixit9232?tab=overview)
 
-### Public GitHub repositories
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dixit9232&theme=material-palenight&layout=compact&langs_count=8)](https://github.com/dixit9232?tab=repositories&type=public)
 
-| Repository | Focus |
-| :--- | :--- |
-| [game_tutorial_coach_mark](https://github.com/dixit9232/game_tutorial_coach_mark) | MIT-licensed Flutter game tutorial coach marks with animated gestures and moving targets. |
-| [MNTN Website](https://github.com/dixit9232/mntn-website) | React, Vite, Tailwind CSS, and Framer Motion landing experience. |
-| [Account Manager](https://github.com/dixit9232/Account_Manager) | Offline Flutter ledger using SQLite and GetX. |
-| [Contact Book](https://github.com/dixit9232/contact_book_using_sqflite) | Flutter contact manager using local SQLite storage. |
-| [Maths Puzzle](https://github.com/dixit9232/Maths_Puzzle) | Flutter numerical puzzle game with 75 levels. |
+**GitHub achievements**
 
-### Gaming Studio
+<a href="https://github.com/dixit9232?achievement=pair-extraordinaire&tab=achievements"><img width="75" height="75" src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" alt="Pair Extraordinaire" /></a> <a href="https://github.com/dixit9232?achievement=pull-shark&tab=achievements"><img width="75" height="75" src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" alt="Pull Shark" /></a> <a href="https://github.com/dixit9232?achievement=quickdraw&tab=achievements"><img width="75" height="75" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" /></a> <a href="https://github.com/dixit9232?achievement=yolo&tab=achievements"><img width="75" height="75" src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" alt="YOLO" /></a>
 
-Four browser games available in Playgama qualification:
+**📊 My GitHub Data**
 
-- [Abyssal Relay: Pipe Puzzle](https://playgama.ai/play/ek3yhyasn56xrh) — 132 underwater pipe puzzles and Daily Dive challenges.
-- [Pipwing Choir: Bird Logic Puzzle](https://playgama.ai/play/v2irbni3nse5cn) — 48 woodland logic challenges.
-- [Wakecrest Trials](https://playgama.ai/play/raebhpxatbxfhe) — Speedboat racing across 15 courses.
-- [Embercurl](https://playgama.ai/play/joci55kvgmh2zw) — Tabletop curling and shuffleboard strategy.
+> 🗂️ [55 public repositories](https://github.com/dixit9232?tab=repositories&type=public)
+>
+> 📈 673 contributions in the preceding year (profile snapshot)
+>
+> 💼 Open to freelance projects and collaboration
 
-## GitHub activity & achievements
+**📅 My contributions by weekday**
 
-[![Followers](https://img.shields.io/github/followers/dixit9232?style=flat-square&label=Followers&color=0F766E&logo=github)](https://github.com/dixit9232?tab=followers) [![Public stars](https://img.shields.io/github/stars/dixit9232?style=flat-square&label=Repository%20stars&color=0F766E&logo=github)](https://github.com/dixit9232?tab=repositories&type=public) [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdixit9232&query=%24.public_repos&label=Public%20repositories&style=flat-square&color=0F766E&logo=github)](https://github.com/dixit9232?tab=repositories&type=public)
+```text
+Monday       46   ██░░░░░░░░░░░░░░░░░░░░░░░    6.84%
+Tuesday     270   ██████████░░░░░░░░░░░░░░░   40.12%
+Wednesday   195   ███████░░░░░░░░░░░░░░░░░░   28.97%
+Thursday     24   █░░░░░░░░░░░░░░░░░░░░░░░░    3.57%
+Friday       31   █░░░░░░░░░░░░░░░░░░░░░░░░    4.61%
+Saturday     61   ██░░░░░░░░░░░░░░░░░░░░░░░    9.06%
+Sunday       46   ██░░░░░░░░░░░░░░░░░░░░░░░    6.84%
+```
 
-**55 public repositories** · **672 contributions recorded in the preceding year** (GitHub profile snapshot, 22 December 2026). Explore my [contribution graph and activity](https://github.com/dixit9232?tab=overview) for the latest record.
+*Activity snapshot from my GitHub contribution calendar, 22 December 2026. The live cards above use publicly available GitHub data. Coding time is not tracked here.*
 
-🏅 **Verified GitHub achievements:** [Pair Extraordinaire](https://github.com/dixit9232?achievement=pair-extraordinaire&tab=achievements) · [Pull Shark](https://github.com/dixit9232?achievement=pull-shark&tab=achievements) · [Quickdraw](https://github.com/dixit9232?achievement=quickdraw&tab=achievements) · [YOLO](https://github.com/dixit9232?achievement=yolo&tab=achievements)
+## Featured Projects
 
-**Training:** Flutter development course, Creative Design & Multimedia Institute (2020–21).  
-**Client feedback:** Four five-star Fiverr reviews featured on my [portfolio](https://dixit-pambhar.vercel.app/#work).
+- [**AI RAG Chatbot**](https://dixit-pambhar.vercel.app/projects/ai-rag-chatbot) — Document-grounded answers with source citations.
+- [**Learnova**](https://dixit-pambhar.vercel.app/projects/learnova) — AI-generated learning content, quizzes and Stripe payments.
+- [**FaithConnect**](https://dixit-pambhar.vercel.app/projects/faithconnect) — Flutter community app with publishing and messaging.
+- [**EcoStock**](https://dixit-pambhar.vercel.app/projects/ecostock) — Inventory operations and admin dashboard.
+- [**Game Tutorial Coach Mark**](https://github.com/dixit9232/game_tutorial_coach_mark) — MIT-licensed interactive Flutter game tutorials.
+- [**MNTN Website**](https://github.com/dixit9232/mntn-website) — React, Vite and Tailwind landing experience.
 
-## Let's build something useful
+**Gaming Studio:** [Abyssal Relay](https://playgama.ai/play/ek3yhyasn56xrh) · [Pipwing Choir](https://playgama.ai/play/v2irbni3nse5cn) · [Wakecrest Trials](https://playgama.ai/play/raebhpxatbxfhe) · [Embercurl](https://playgama.ai/play/joci55kvgmh2zw) (Playgama qualification)
 
-I'm open to freelance and remote collaborations involving Flutter, full-stack engineering, applied AI, and business automation. Share your idea, the users you're building for, and the outcomes you're aiming for.
-
-**[Start a project](https://dixit-pambhar.vercel.app/contact) · [Email me](mailto:dixitpambhar9232@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/dixit-flutter-developer/)**
+[See all projects](https://dixit-pambhar.vercel.app/projects) · [Engineering case studies](https://dixit-pambhar.vercel.app/case-studies) · [Start a project](https://dixit-pambhar.vercel.app/contact)
